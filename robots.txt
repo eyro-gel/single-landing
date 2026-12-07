@@ -36,4 +36,4 @@ Disallow: /
 User-agent: Amazonbot
 Disallow: /
 
-Sitemap: https://builtbyaero.dev/sitemap.xml
+Sitemap: https://www.builtbyaero.dev/sitemap.xml
