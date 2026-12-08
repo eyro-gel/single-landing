@@ -110,6 +110,9 @@ a{color:inherit}
 .room{position:sticky;top:var(--hud);height:calc(100svh - var(--hud));overflow:hidden;background:var(--ink);
   --p:60vw;--d:46vw;perspective:var(--p)}
 .cam{position:absolute;inset:0;transform-style:preserve-3d;transform:translate3d(0,0,var(--z,0px));will-change:transform}
+/* the camera's own box lies in front of the back wall in 3D and would swallow every click meant for it */
+.cam{pointer-events:none}
+.cam > *{pointer-events:auto}
 .wall{position:absolute;overflow:hidden}
 .back{inset:0;transform:translateZ(calc(var(--d) * -1));background:var(--ink) var(--dots) 0 0/14px 14px}
 .left{left:0;top:0;width:var(--d);height:100%;transform-origin:0 50%;transform:rotateY(90deg);background:var(--ink)}
