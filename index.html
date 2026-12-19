@@ -530,6 +530,18 @@ html:not(.js) .plan li{color:var(--cream)}
   .rc-w{flex:0 0 78vw;min-width:0;scroll-snap-align:center}
   .rc{min-height:25rem}
 }
+/* short landscape screens: the screenshot sits left, the title and buttons right, so nothing overlaps */
+@media (min-width:641px) and (max-height:520px){
+  .js .stagew{grid-template-columns:minmax(0,min(62%,calc((100svh - var(--hud) - 6.5rem) * 1.78))) minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);align-content:stretch;
+    column-gap:clamp(1rem,2.5vw,2rem);row-gap:.7rem;--cw:auto}
+  .js .wheel{display:none}
+  .js .wtop{grid-column:1 / -1;grid-row:1}
+  .js .wframe{grid-column:1;grid-row:2;align-self:center;justify-self:start;width:100%;max-height:100%}
+  .js .wcap{grid-column:2;grid-row:2;align-self:center;justify-items:start;text-align:left;padding-top:0}
+  .js .wmeta{justify-content:flex-start}
+  .js .wtitle{font-size:clamp(1.6rem,min(4vw,9vh),3rem)}
+}
+
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition-duration:.01ms!important}}
 </style>
 <script type="application/ld+json">
